@@ -37,7 +37,7 @@ ssr-transcribe = { path = "../../crates/ssr-transcribe" }
 # Asking Windows directly what the display scale is; the window reports the
 # wrong answer, which is what apply_scale_correction exists to work around.
 [target.'cfg(windows)'.dependencies.windows]
-version = "0.62"
+version = "0.101"
 features = ["Win32_Foundation", "Win32_UI_HiDpi"]
 
 [features]
